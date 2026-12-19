@@ -11,11 +11,16 @@
   <img src="./badges/cloudflare.svg" alt="Cloudflare" height="28">
 </p>
 
-I'm a **business intelligence and AI analyst** in **Wellington, New Zealand**. I used to build machine learning models for ad delivery. I also run [Corollary](https://corollary.co.nz/), where I help small businesses automate reporting and turn spreadsheets into web apps.
+I run [Corollary](https://corollary.co.nz/) in **Wellington, New Zealand**. I help businesses decide **where AI is worth using** and work with their teams to put it into practice. That can mean integrating an AI tool into a daily workflow, building and launching custom software, or upgrading a system the team already relies on.
 
-I like building AI tools that show their work. [Docling RAG Agent](https://github.com/BrysonAI/Docling-RAG-Agent) lets you ask questions about your documents and check the sources behind each answer. With [Self-Improving Agent](https://github.com/BrysonAI/Self-Improving-Agent), you decide when the chatbot should remember your feedback. It keeps those notes in a Markdown file you can read and edit.
+My background is in machine learning for advertising. These days, I'm exploring **how businesses win and keep customers**. If enquiries double but sales stay flat, is the problem who the ads reach, what the business offers, or how the team follows up? My goal is to learn how to spot the real constraint and bring together the right people, skills and tools to address it.
 
-My latest side project brings me back to advertising, this time on the creative side. [GenUGC](https://genugc.corollary.co.nz/) turns product photos and a short brief into video ads. **Building something in Wellington? Let's grab a coffee and compare notes.**
+**Two tools I've built to help businesses reach new customers**
+
+- [**GenUGC**](https://genugc.corollary.co.nz/) turns product photos and a short brief into video ads, complete with a script and voiceover.
+- [**Hiland SEO**](https://ai.hilandseo.com/) turns keywords into articles and lets teams schedule and publish them to WordPress or Shopify.
+
+If you're working through a growth challenge in Wellington, [let's compare notes over coffee](https://www.linkedin.com/in/chengyu-bai-7b4b65207/).
 
 <p>
   Find me online &nbsp;
