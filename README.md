@@ -7,7 +7,6 @@
   <img src="./badges/ai-agents.svg" alt="AI Agents" height="28">
   <img src="./badges/rag.svg" alt="RAG" height="28">
   <img src="./badges/power-bi.svg" alt="Power BI" height="28">
-  <img src="./badges/n8n.svg" alt="n8n" height="28">
   <img src="./badges/cloudflare.svg" alt="Cloudflare" height="28">
 </p>
 
