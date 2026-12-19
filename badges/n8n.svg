@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="28" viewBox="0 0 70 28" role="img" aria-label="n8n" color="#C03B59">
+  <title>n8n</title>
+  <rect width="70" height="28" fill="#C03B59"/>
+  <g transform="translate(10 6) scale(.889)" fill="white"><g fill="none" stroke="white" stroke-width="1.6"><circle cx="2.5" cy="9" r="1.7"/><circle cx="9" cy="5" r="1.7"/><circle cx="9" cy="13" r="1.7"/><circle cx="15.5" cy="5" r="1.7"/><path d="M10.7 5h3.1M4.2 9c1.7 0 1.5-4 3.1-4m-3.1 4c1.7 0 1.5 4 3.1 4"/></g></g>
+  <text x="46" y="18" text-anchor="middle" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" letter-spacing="1.1" fill="white">N8N</text>
+</svg>

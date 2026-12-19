@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="28" viewBox="0 0 104 28" role="img" aria-label="Power BI" color="#A15C08">
+  <title>Power BI</title>
+  <rect width="104" height="28" fill="#A15C08"/>
+  <g transform="translate(10 6) scale(.889)" fill="white"><rect x="2" y="9" width="4" height="8" rx="1" fill-opacity=".72"/><rect x="7" y="5" width="4" height="12" rx="1" fill-opacity=".88"/><rect x="12" y="1" width="4" height="16" rx="1"/></g>
+  <text x="63" y="18" text-anchor="middle" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" letter-spacing="1.1" fill="white">POWER BI</text>
+</svg>
